@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styless.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <title>Tragamonedas</title>
+</head>
+<body>
+    <div class="caja-padre">
+        <section class="puntos">
+            <label>Creditos:</label>
+            <input type="text" id="credito">
+            <label>Ganaste:</label>
+            <input type="text" id="gana" disabled>
+            <p id="resultado"></p>
+        </section>
+        <br>
+        <section class="items">
+                <div class="columna"><img src="https://img.freepik.com/vector-premium/lindo-dibujo-animado-manzana-ilustracion-vectorial-manzana-roja-estilo-dibujo-grafico-plano_755719-5765.jpg" alt="manzana" id="columna1"></div>
+                <div class="columna"><img src="https://img.freepik.com/vector-premium/lindo-dibujo-animado-manzana-ilustracion-vectorial-manzana-roja-estilo-dibujo-grafico-plano_755719-5765.jpg" alt="manzana" id="columna2"></div>
+                <div class="columna"><img src="https://img.freepik.com/vector-premium/lindo-dibujo-animado-manzana-ilustracion-vectorial-manzana-roja-estilo-dibujo-grafico-plano_755719-5765.jpg" alt="manzana" id="columna3"></div>
+        </section>
+        <br>
+        <section class="controles">
+            <form>
+                <label>Bet</label>
+                <select id="bet">
+                    <option value="1">1c</option>
+                    <option value="10">10c</option>
+                    <option value="20">20c</option>
+                    <option value="50">50c</option>
+                    <option value="100">100c</option>
+                    <option value="200">200c</option>
+                    <option value="500">500c</option>
+                </select>
+                <input type="button" value="GIRAR" id="girar" onclick="girar">
+            </form>
+        </section>
+        <br>
+        <section class="premios">
+            <div class="columnas">
+                <div style="clear: left">
+                    <img src="https://img.freepik.com/vector-premium/lindo-dibujo-animado-manzana-ilustracion-vectorial-manzana-roja-estilo-dibujo-grafico-plano_755719-5765.jpg" alt="manzana"></div><div class="columna"><img src="https://img.freepik.com/vector-premium/lindo-dibujo-animado-manzana-ilustracion-vectorial-manzana-roja-estilo-dibujo-grafico-plano_755719-5765.jpg" alt="manzana"></div><div class="columna"><img src="https://img.freepik.com/vector-premium/lindo-dibujo-animado-manzana-ilustracion-vectorial-manzana-roja-estilo-dibujo-grafico-plano_755719-5765.jpg" alt="manzana"><span>1000c</span>
+                </div>
+                <div style="clear: left">
+                    <img src="https://img.freepik.com/vector-premium/vector-dibujos-animados-limon-ilustracion-concepto-obra-arte-estilo-plano_871209-8604.jpg?w=1380" alt="limon"><img src="https://img.freepik.com/vector-premium/vector-dibujos-animados-limon-ilustracion-concepto-obra-arte-estilo-plano_871209-8604.jpg?w=1380" alt="limon"><img src="https://img.freepik.com/vector-premium/vector-dibujos-animados-limon-ilustracion-concepto-obra-arte-estilo-plano_871209-8604.jpg?w=1380" alt="limon"><span>320c</span>
+                </div>
+                <div style="clear: left">
+                    <img src="https://www.dibujos-faciles.com/wp-content/uploads/2025/02/Cherry-4-5.jpg" alt="cereza"><img src="https://www.dibujos-faciles.com/wp-content/uploads/2025/02/Cherry-4-5.jpg" alt="cereza"><img src="https://www.dibujos-faciles.com/wp-content/uploads/2025/02/Cherry-4-5.jpg" alt="cereza"><span>300c</span>
+                </div>
+                <div style="clear: left">
+                    <img src="https://img.freepik.com/vector-premium/ilustracion-fruta-uva-fruta-fresca-aislada-sobre-fondo-blanco-estilo-dibujos-animados-uva-morada_597063-31.jpg" alt="uva"><img src="https://img.freepik.com/vector-premium/ilustracion-fruta-uva-fruta-fresca-aislada-sobre-fondo-blanco-estilo-dibujos-animados-uva-morada_597063-31.jpg" alt="uva"><img src="https://img.freepik.com/vector-premium/ilustracion-fruta-uva-fruta-fresca-aislada-sobre-fondo-blanco-estilo-dibujos-animados-uva-morada_597063-31.jpg" alt="uva"><span>250c</span>
+                </div>
+                <div style="clear: left">
+                    <img src="https://img.freepik.com/vector-premium/dibujo-dibujos-animados-pina-hoja-verde-el_1016520-49571.jpg" alt="pina"><img src="https://img.freepik.com/vector-premium/dibujo-dibujos-animados-pina-hoja-verde-el_1016520-49571.jpg" alt="pina"><img src="https://img.freepik.com/vector-premium/dibujo-dibujos-animados-pina-hoja-verde-el_1016520-49571.jpg" alt="pina" id="pi"><span>200c</span>
+                </div>
+            </div>
+            <div class="columnas">
+                <div style="clear: left">
+                    <img src="https://img.freepik.com/vector-premium/vector-sandia-dibujos-animados_1023984-20107.jpg" alt="sandia"><img src="https://img.freepik.com/vector-premium/vector-sandia-dibujos-animados_1023984-20107.jpg" alt="sandia"><img src="https://img.freepik.com/vector-premium/vector-sandia-dibujos-animados_1023984-20107.jpg" alt="sandia"><span>120c</span>
+                </div>
+                <div style="clear: left">
+                    <img src="https://img.freepik.com/vector-premium/vector-dibujos-animados-pera_889056-108442.jpg?w=2000" alt="pera"><img src="https://img.freepik.com/vector-premium/vector-dibujos-animados-pera_889056-108442.jpg?w=2000" alt="pera"><img src="https://img.freepik.com/vector-premium/vector-dibujos-animados-pera_889056-108442.jpg?w=2000" alt="pera"><span>100c</span>
+                </div>
+                <div style="clear: left">
+                    <img src="https://img.freepik.com/vector-premium/ilustracion-vector-fruta-realista-vector-coco_927105-912.jpg" alt="coco"><img src="https://img.freepik.com/vector-premium/ilustracion-vector-fruta-realista-vector-coco_927105-912.jpg" alt="coco"><img src="https://img.freepik.com/vector-premium/ilustracion-vector-fruta-realista-vector-coco_927105-912.jpg" alt="coco"><span>40c</span>
+                </div>
+                <div style="clear: left">
+                    <img src="https://img.freepik.com/vector-premium/dibujo-rebanada-melon-rebaja-fruta-el_1128391-6896.jpg?w=2000" alt="melon"><img src="https://img.freepik.com/vector-premium/dibujo-rebanada-melon-rebaja-fruta-el_1128391-6896.jpg?w=2000" alt="melon"><img src="https://img.freepik.com/vector-premium/dibujo-rebanada-melon-rebaja-fruta-el_1128391-6896.jpg?w=2000" alt="melon"><span>20c</span>
+                </div>
+            </div>
+        </section>
+        <br><br>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
